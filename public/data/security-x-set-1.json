@@ -1,0 +1,982 @@
+[
+  {
+    "question": "Which of the following BEST describes the 'confidentiality' principle of the CIA triad?",
+    "options": [
+      "Data is accurate and has not been tampered with.",
+      "Data is available to authorized users when needed.",
+      "Data is protected from unauthorized disclosure.",
+      "Users can be held accountable for their actions."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What type of authentication factor is a fingerprint scan?",
+    "options": [
+      "Something you know",
+      "Something you have",
+      "Something you are",
+      "Somewhere you are"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "An attacker calls an employee pretending to be from the IT help desk, attempting to trick the employee into revealing their password. What is this attack called?",
+    "options": [
+      "Phishing",
+      "Vishing",
+      "Tailgating",
+      "SQL Injection"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is a symmetric encryption algorithm?",
+    "options": [
+      "RSA",
+      "AES",
+      "Diffie-Hellman",
+      "ECC"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the primary purpose of a 'firewall'?",
+    "options": [
+      "To encrypt data on a hard drive.",
+      "To filter network traffic based on a set of security rules.",
+      "To detect malware on a workstation.",
+      "To authenticate users to the network."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A company wants to ensure that data has not been altered in transit. Which security goal does this relate to?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Non-repudiation"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the process of 'patch management'?",
+    "options": [
+      "Responding to an active security breach.",
+      "Training users on security policies.",
+      "The process of identifying, testing, and deploying updates to software to fix vulnerabilities.",
+      "Creating backups of critical data."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is an example of 'malware' that disguises itself as legitimate software?",
+    "options": [
+      "Virus",
+      "Worm",
+      "Trojan",
+      "Spyware"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is the 'principle of least privilege'?",
+    "options": [
+      "Granting all users administrative rights.",
+      "Granting users only the minimum permissions necessary to perform their job.",
+      "Allowing users to access the network from any location.",
+      "Using the weakest possible encryption."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is used to verify the integrity of a downloaded file?",
+    "options": [
+      "A digital signature",
+      "A hash value",
+      "A symmetric key",
+      "An access control list"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "An attacker sends an email to a specific, high-value target, such as a CEO. What is this type of phishing attack called?",
+    "options": [
+      "Vishing",
+      "Whaling",
+      "Smishing",
+      "Pharming"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the purpose of a 'DMZ' (Demilitarized Zone) in a network?",
+    "options": [
+      "A network segment for internal workstations.",
+      "A high-security zone for database servers.",
+      "An isolated network segment that hosts public-facing servers, separating them from the internal network.",
+      "A wireless network for guest access."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following provides security for wireless networks?",
+    "options": [
+      "WPA3",
+      "WEP",
+      "SSH",
+      "SSL"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is 'multi-factor authentication' (MFA)?",
+    "options": [
+      "Using a very long and complex password.",
+      "Using two or more different types of authentication factors.",
+      "Logging in from multiple different devices.",
+      "Changing your password multiple times."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "In a 'Business Continuity Plan' (BCP), what is the 'RPO' (Recovery Point Objective)?",
+    "options": [
+      "The maximum time a system can be down.",
+      "The maximum acceptable amount of data loss, measured in time.",
+      "The time it takes to detect an incident.",
+      "The total cost of the recovery process."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is a common 'command injection' vulnerability?",
+    "options": [
+      "A web form that allows a user to input data that is directly executed by the server's operating system.",
+      "A web form that allows a user to input script that runs in another user's browser.",
+      "An attacker intercepting and modifying data in transit.",
+      "An attacker flooding a server with requests."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is a 'honeypot'?",
+    "options": [
+      "A secure server used to store passwords.",
+      "A decoy system designed to attract and trap attackers.",
+      "A tool for scanning network vulnerabilities.",
+      "A type of firewall."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is a 'hashing' algorithm?",
+    "options": [
+      "AES",
+      "RSA",
+      "SHA-256",
+      "DES"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is the primary function of a 'SIEM' (Security Information and Event Management) system?",
+    "options": [
+      "To prevent all network intrusions.",
+      "To provide antivirus protection for endpoints.",
+      "To aggregate, correlate, and analyze log data from multiple sources.",
+      "To manage user passwords."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A 'vulnerability scan' is an active attempt to exploit weaknesses found in a system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which cloud computing model provides the customer with a fully functional application, managed by the provider?",
+    "options": [
+      "IaaS (Infrastructure as a Service)",
+      "PaaS (Platform as a Service)",
+      "SaaS (Software as a Service)",
+      "DaaS (Desktop as a Service)"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'phishing'?",
+    "options": [
+      "A physical attack involving following someone through a secure door.",
+      "A broad social engineering attack, often via email, to deceive users into revealing sensitive information.",
+      "A type of malware that encrypts files.",
+      "An attack that overwhelms a server with traffic."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which policy defines the proper use of an organization's computers and networks?",
+    "options": [
+      "Acceptable Use Policy (AUP)",
+      "Disaster Recovery Plan (DRP)",
+      "Password Policy",
+      "Incident Response Plan"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What does a 'DDoS' (Distributed Denial of Service) attack do?",
+    "options": [
+      "Steals data from a database.",
+      "Encrypts files and demands a ransom.",
+      "Overwhelms a target system with traffic from many different sources, making it unavailable.",
+      "Intercepts communication between two parties."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "In 'PKI' (Public Key Infrastructure), who is responsible for verifying a user's identity before a certificate is issued?",
+    "options": [
+      "Certificate Authority (CA)",
+      "Registration Authority (RA)",
+      "The end-user",
+      "A firewall"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the 'chain of custody'?",
+    "options": [
+      "The order of command in an organization.",
+      "A list of all security vulnerabilities.",
+      "A chronological document showing the seizure, custody, control, transfer, and disposition of evidence.",
+      "The process of patching servers."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is an 'asymmetric' encryption algorithm?",
+    "options": [
+      "AES",
+      "DES",
+      "3DES",
+      "RSA"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "What is 'tailgating'?",
+    "options": [
+      "A network sniffing attack.",
+      "Following an authorized person through a secure entryway without providing credentials.",
+      "Looking at someone's screen to steal information.",
+      "Sending a deceptive email."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'salt' is used to protect against what type of attack?",
+    "options": [
+      "DDoS attacks",
+      "SQL injection attacks",
+      "Rainbow table attacks",
+      "Cross-site scripting attacks"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is a type of 'biometric' authenticator?",
+    "options": [
+      "A password",
+      "A smart card",
+      "An iris scan",
+      "A one-time password token"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'spyware'?",
+    "options": [
+      "Software that locks a user's files and demands payment.",
+      "Malware that spreads itself to other computers on a network.",
+      "Malware that secretly monitors a user's activity and collects information.",
+      "A decoy system to trap hackers."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which regulation governs the protection of 'Protected Health Information' (PHI) in the United States?",
+    "options": [
+      "GDPR",
+      "PCI-DSS",
+      "SOX",
+      "HIPAA"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "In 'risk management', what is 'risk avoidance'?",
+    "options": [
+      "Buying insurance for the risk.",
+      "Implementing a control to reduce the risk.",
+      "Deciding not to engage in an activity that causes the risk.",
+      "Knowingly accepting the risk."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What does 'non-repudiation' provide?",
+    "options": [
+      "Proof that a message was not altered.",
+      "Proof that a message can only be read by the intended recipient.",
+      "Proof of the sender's identity, preventing them from denying they sent the message.",
+      "Proof that the network is available."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is a 'physical' security control?",
+    "options": [
+      "A firewall rule",
+      "An encryption algorithm",
+      "A security awareness policy",
+      "A locked server room door"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "An attacker places a malicious script in the comments section of a trusted website. When other users view the comments, the script runs in their browser. What is this attack?",
+    "options": [
+      "Stored (or Persistent) XSS",
+      "Reflected XSS",
+      "SQL Injection",
+      "CSRF"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is the purpose of a 'backup'?",
+    "options": [
+      "To prevent all security incidents.",
+      "To ensure data can be restored in case of loss, corruption, or disaster.",
+      "To filter malicious network traffic.",
+      "To authenticate users."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is a 'zero-day' vulnerability?",
+    "options": [
+      "A vulnerability that has a severity score of zero.",
+      "A vulnerability that is publicly known but has no patch available.",
+      "A vulnerability in a physical security control.",
+      "A vulnerability that can be exploited in zero seconds."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is an example of an 'administrative' control?",
+    "options": [
+      "A firewall",
+      "A security guard",
+      "A mandatory vacation policy",
+      "An antivirus software"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'hashing'?",
+    "options": [
+      "A two-way process of encrypting and decrypting data.",
+      "A one-way function that creates a unique, fixed-length string (a 'digest') from an input.",
+      "A method of hiding data within another file.",
+      "A technique for bypassing authentication."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "SSH (Secure Shell) is used to provide a secure channel over an unsecured network.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is a 'botnet'?",
+    "options": [
+      "A type of antivirus software.",
+      "A network of private computers controlled by a single user.",
+      "A network of compromised computers (zombies) controlled by an attacker to perform malicious tasks.",
+      "A secure network for corporate communication."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "In 'forensics', what is the 'order of volatility'?",
+    "options": [
+      "The order in which you interview witnesses.",
+      "The correct order for shutting down a compromised system.",
+      "The sequence in which data should be collected, from most volatile (e.g., RAM) to least volatile (e.g., hard drives).",
+      "A list of the most dangerous malware."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is a 'key-stretching' algorithm?",
+    "options": [
+      "AES",
+      "RSA",
+      "bcrypt",
+      "MD5"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is the primary purpose of 'input validation' in secure coding?",
+    "options": [
+      "To make the application run faster.",
+      "To ensure that user-supplied data is properly formatted and safe before being processed.",
+      "To encrypt all user data.",
+      "To log all user inputs."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'rootkit' is malware designed to gain administrative-level control over a system while remaining hidden.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What does a 'Network Intrusion Detection System' (NIDS) do?",
+    "options": [
+      "It actively blocks malicious network traffic.",
+      "It monitors network traffic for suspicious activity and sends an alert.",
+      "It monitors a single host for suspicious activity.",
+      "It encrypts all network traffic."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is NOT one of the three main factors of authentication?",
+    "options": [
+      "Something you know",
+      "Something you have",
+      "Something you are",
+      "Something you buy"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "What is a 'man-in-the-middle' (MITM) attack?",
+    "options": [
+      "An attacker flooding a server with requests.",
+      "An attacker secretly intercepting and possibly altering communications between two parties.",
+      "An attacker sending a deceptive email.",
+      "An attacker gaining physical access to a server."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following describes 'availability' in the CIA triad?",
+    "options": [
+      "Ensuring data is protected from unauthorized access.",
+      "Ensuring data is accurate and trustworthy.",
+      "Ensuring systems and data are accessible to authorized users when needed.",
+      "Ensuring users can be held accountable."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is a 'SQL injection' attack?",
+    "options": [
+      "An attack that injects malicious code into a user's browser.",
+      "An attack that inserts malicious SQL queries into an application's input fields to manipulate the backend database.",
+      "An attack that uses a compromised computer to send spam.",
+      "A physical attack on a database server."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which 'RAID' level provides mirroring and redundancy by writing identical data to two disks?",
+    "options": [
+      "RAID 0 (Striping)",
+      "RAID 1 (Mirroring)",
+      "RAID 5 (Striping with Parity)",
+      "RAID 10 (Striping of Mirrors)"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'hot site' is a disaster recovery location that is fully equipped and ready to resume operations immediately.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is the purpose of 'separation of duties'?",
+    "options": [
+      "To ensure no single individual has control over all parts of a critical process, to prevent fraud or error.",
+      "To require all employees to take a vacation.",
+      "To separate the company's network into different VLANs.",
+      "To give one person all critical responsibilities."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is an example of 'something you have' for authentication?",
+    "options": [
+      "A password",
+      "A fingerprint",
+      "A USB smart card",
+      "Your mother's maiden name"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'ransomware'?",
+    "options": [
+      "Malware that steals credit card information.",
+      "Malware that encrypts a victim's files and demands a payment to decrypt them.",
+      "Malware that secretly monitors user activity.",
+      "Malware that sends large volumes of spam."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "In 'cryptography', what are 'keys'?",
+    "options": [
+      "Physical locks for server rooms.",
+      "The passwords used to log in to a system.",
+      "A piece of information (a parameter) that determines the functional output of a cryptographic algorithm.",
+      "A list of user permissions."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is a 'threat actor'?",
+    "options": [
+      "A firewall",
+      "An 'Advanced Persistent Threat' (APT)",
+      "A software vulnerability",
+      "An encryption algorithm"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is a 'digital signature' used for?",
+    "options": [
+      "To provide confidentiality for an email.",
+      "To provide integrity, authentication, and non-repudiation.",
+      "To scan for viruses in an attachment.",
+      "To bypass a firewall."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'vulnerability' is a weakness in a system that can be exploited.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is a 'technical' control?",
+    "options": [
+      "A security policy",
+      "Security awareness training",
+      "An Access Control List (ACL) on a router",
+      "A security guard"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is a 'worm'?",
+    "options": [
+      "Malware that disguises itself as legitimate software.",
+      "Malware that requires a user to run it to spread.",
+      "Malware that self-replicates and spreads to other systems on its own, often over a network.",
+      "Malware that locks a user's files."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What does a 'penetration test' involve?",
+    "options": [
+      "Passively scanning a network for open ports.",
+      "Interviewing employees about security policies.",
+      "Actively attempting to exploit vulnerabilities to determine if unauthorized access or other malicious activity is possible.",
+      "Reviewing system logs for suspicious activity."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which 'incident response' phase involves identifying, validating, and prioritizing an incident?",
+    "options": [
+      "Preparation",
+      "Detection and Analysis",
+      "Containment, Eradication, and Recovery",
+      "Post-Incident Activity"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the purpose of a 'VPN' (Virtual Private Network)?",
+    "options": [
+      "To create a secure, encrypted tunnel over an untrusted network, like the internet.",
+      "To block all incoming network traffic.",
+      "To host a public-facing website.",
+      "To scan for malware."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is 'social engineering'?",
+    "options": [
+      "A method of designing secure networks.",
+      "A technical attack that exploits software bugs.",
+      "A psychological attack that manipulates people into performing actions or divulging confidential information.",
+      "A type of encryption."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A 'threat' is a person or thing likely to cause damage, while a 'vulnerability' is a weakness that can be exploited.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is an example of 'data at rest'?",
+    "options": [
+      "Data being sent over a WiFi network.",
+      "Data stored on a hard drive.",
+      "Data being processed by a CPU.",
+      "Data in a chat message being typed."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What does 'BYOD' stand for?",
+    "options": [
+      "Bring Your Own Device",
+      "Backup Your Own Data",
+      "Build Your Own Datacenter",
+      "Block Your Own DNS"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which regulation specifically governs the security of credit card data?",
+    "options": [
+      "HIPAA",
+      "SOX",
+      "GDPR",
+      "PCI-DSS"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "What is 'shoulder surfing'?",
+    "options": [
+      "A network attack.",
+      "A social engineering attack where the attacker visually observes a user entering sensitive information.",
+      "A type of malware.",
+      "A vulnerability scanning technique."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which protocol is used for secure web browsing and encrypts traffic between a browser and a web server?",
+    "options": [
+      "FTP",
+      "Telnet",
+      "HTTPS",
+      "HTTP"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is the primary function of an 'antivirus' program?",
+    "options": [
+      "To filter network traffic.",
+      "To encrypt files.",
+      "To detect and remove malicious software from a computer.",
+      "To back up data."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "In 'PKI', what is a 'CRL' (Certificate Revocation List)?",
+    "options": [
+      "A list of all valid certificates.",
+      "A list of certificates that are no longer valid and should not be trusted.",
+      "A list of all users on the network.",
+      "A list of all trusted Certificate Authorities."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the 'availability' component of a 'Business Impact Analysis' (BIA)?",
+    "options": [
+      "Determining how long a business function can be down before the organization is critically impacted.",
+      "Identifying who has access to the data.",
+      "Calculating the financial cost of a disaster.",
+      "Determining the cause of an incident."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "A 'firewall' operates at Layer 3 (Network) and Layer 4 (Transport) of the OSI model, while a 'WAF' (Web Application Firewall) operates at Layer 7 (Application).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is 'steganography'?",
+    "options": [
+      "A type of encryption.",
+      "The practice of concealing a file, message, image, or video within another file, message, image, or video.",
+      "A method of network routing.",
+      "A technique for password cracking."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which 'incident response' phase involves returning systems to normal operation after an incident?",
+    "options": [
+      "Preparation",
+      "Detection and Analysis",
+      "Recovery",
+      "Containment"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "Which of the following is the MOST secure protocol for remote administration of a server?",
+    "options": [
+      "Telnet",
+      "FTP",
+      "SSH",
+      "HTTP"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What type of 'control' is security awareness training?",
+    "options": [
+      "Technical",
+      "Physical",
+      "Administrative",
+      "Corrective"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is a 'script kiddie'?",
+    "options": [
+      "A highly-skilled, state-sponsored attacker.",
+      "An attacker who uses pre-existing scripts and tools to launch attacks, but lacks deep technical knowledge.",
+      "An internal employee who attacks the organization.",
+      "A security researcher who finds vulnerabilities."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is an example of 'something you know' for authentication?",
+    "options": [
+      "A retina scan",
+      "A smart card",
+      "A password",
+      "A fingerprint"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'smishing'?",
+    "options": [
+      "Phishing attacks conducted over the phone (voice).",
+      "Phishing attacks conducted via SMS (text messages).",
+      "Phishing attacks targeting high-level executives.",
+      "A type of network attack."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'cold site' is a disaster recovery location that provides only basic infrastructure (power, cooling) and requires the organization to bring in their own equipment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is the purpose of 'Network Address Translation' (NAT)?",
+    "options": [
+      "To encrypt all network traffic.",
+      "To translate private, non-routable IP addresses into a public IP address for internet access.",
+      "To assign IP addresses to devices on a network.",
+      "To block malicious websites."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is a 'brute-force' attack?",
+    "options": [
+      "An attack that manipulates a user into revealing a password.",
+      "An attack that attempts every possible combination for a password or key.",
+      "An attack that uses a precomputed list of hashes (a rainbow table).",
+      "An attack that intercepts network traffic."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which 'RAID' level provides striping with no fault tolerance?",
+    "options": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "RAID 10"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is a 'virtual machine' (VM)?",
+    "options": [
+      "A physical server in a data center.",
+      "A software-based emulation of a physical computer.",
+      "A type of network switch.",
+      "A security policy."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Which of the following is a 'qualitative' risk assessment?",
+    "options": [
+      "Calculating the Annualized Loss Expectancy (ALE).",
+      "Assigning a dollar value to a risk.",
+      "Using descriptive terms like 'High', 'Medium', and 'Low' to describe risk.",
+      "Calculating the Single Loss Expectancy (SLE)."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'job rotation'?",
+    "options": [
+      "A policy that moves employees between different roles to prevent fraud and detect irregularities.",
+      "A policy that requires employees to take a vacation.",
+      "A method for backing up data.",
+      "A way to load balance servers."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is a 'security baseline'?",
+    "options": [
+      "The most severe security incident an organization has ever had.",
+      "A documented, standard configuration for a system or network device that is considered secure.",
+      "A list of all company assets.",
+      "The minimum time a system must be online."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "What is an 'Evil Twin' attack?",
+    "options": [
+      "A phishing email that looks like it's from a colleague.",
+      "A physical attack where an attacker impersonates an employee.",
+      "A fraudulent Wi-Fi access point that appears to be legitimate, designed to intercept traffic.",
+      "A type of brute-force attack."
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A 'hypervisor' is software used to create and manage virtual machines.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is a 'preventive' security control?",
+    "options": [
+      "An audit log",
+      "An alarm",
+      "A firewall",
+      "A backup"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is 'data masking'?",
+    "options": [
+      "Encrypting an entire database.",
+      "The process of obscuring specific data (e.g., 'xxx-xx-1234') within a dataset.",
+      "Deleting data.",
+      "Creating a hash of a file."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "In 'risk management', what is 'risk acceptance'?",
+    "options": [
+      "Buying insurance to cover the risk.",
+      "Implementing a firewall.",
+      "Deciding not to perform a risky activity.",
+      "Formally acknowledging a risk and choosing not to take any action against it."
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "What is a 'Public Key' used for in asymmetric cryptography?",
+    "options": [
+      "To encrypt data and verify signatures.",
+      "To decrypt data and create signatures.",
+      "To be kept secret by the owner.",
+      "To encrypt and decrypt data."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following is a 'detective' security control?",
+    "options": [
+      "A security policy",
+      "A security guard",
+      "A server log",
+      "A door lock"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "What is the primary function of 'DHCP' (Dynamic Host Configuration Protocol)?",
+    "options": [
+      "To resolve domain names to IP addresses.",
+      "To automatically assign IP addresses and other network configuration to devices.",
+      "To securely transfer files.",
+      "To send email."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A 'Private Key' in asymmetric cryptography must be kept secret by its owner.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0
+  }
+]

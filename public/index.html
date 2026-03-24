@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="StaticTest Engine: A simple, browser-based practice test application. Load your own test questions in JSON format, set a timer, and take tests with instant scoring and review.">
+
+    <meta name="keywords" content="test, practice, quiz, exam, learning">
+
+    <meta name="author" content="StaticTest Engine">
+
+    <meta name="theme-color" content="#3b82f6">
+
+    <meta property="og:title" content="StaticTest Engine">
+
+    <meta property="og:description" content="A simple, browser-based practice test application. Load your own test questions and take tests with instant scoring.">
+
+    <meta property="og:type" content="website">
+
+    <meta name="robots" content="index, follow">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c308f089-85b7-462f-ab87-7e6b16f70143"></script>
+
+    <title>StaticTest Engine</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <!-- Using Tailwind CSS for a clean, responsive layout -->
+
+    <!-- <script src="static/css/"></script> -->
+
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+        <style type="text/tailwindcss">
+            @theme {
+                --color-clifford: #da373d;
+            }
+        </style>
+
+        <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="font-sans antialiased text-gray-800">
+
+    <div>
+
+        <p><a href="readme.html" class="no-underline">Help ❓</a></p>
+
+    </div>
+
+
+    <div class="container mx-auto p-4 md:p-8 max-w-3xl">
+
+
+        <!-- Header -->
+
+        <header class="mb-8">
+
+            <h1 class="text-4xl font-bold text-center text-blue-700">StaticTest Engine</h1>
+
+            <p class="text-center text-lg text-gray-600">Load a JSON file to start your practice test.</p>
+
+        </header>
+
+
+        <!-- Main Content Area -->
+
+        <main class="bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+
+
+            <!-- View 1: Setup View -->
+
+            <section id="setup-view">
+
+                <h2 class="text-2xl font-semibold mb-4 text-gray-700">Test Setup</h2>
+
+
+                <!-- Error/Success Message Box -->
+
+                <div id="message-box" class="mb-4 p-4 rounded-lg hidden"></div>
+
+
+                <!-- Step 1: Load Questions -->
+
+                <div class="mb-6">
+
+                    <label for="json-textarea" class="block text-lg font-medium mb-2">Paste JSON Data:</label>
+
+                    <textarea id="json-textarea" rows="8" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500" placeholder="[&#10;  {&#10;    &quot;question&quot;: &quot;What is 2+2?&quot;,&#10;    &quot;options&quot;: [&quot;3&quot;, &quot;4&quot;, &quot;5&quot;],&#10;    &quot;answer_index&quot;: 1&#10;  }&#10;]"></textarea>
+
+                </div>
+
+
+                <div class="flex items-center justify-center mb-6">
+
+                    <span class="text-gray-500">--- OR ---</span>
+
+                </div>
+
+
+                <div class="mb-6">
+
+                    <label for="file-input" class="block text-lg font-medium mb-2">Upload JSON File:</label>
+
+                    <input type="file" id="file-input" accept=".json" class="w-full p-3 border border-gray-300 rounded-lg file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100">
+
+                </div>
+
+
+                <!-- Status of loaded questions -->
+
+                <div class="mb-6 p-4 bg-gray-50 rounded-lg">
+
+                    <h3 class="text-lg font-medium text-gray-700">Data Status:</h3>
+
+                    <p id="data-status" class="text-gray-600">No question set loaded.</p>
+
+                    <button type="button" id="clear-data-button" class="mt-2 px-4 py-2 text-sm font-medium text-white bg-red-600 rounded-lg hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 hidden">
+
+                        Clear Loaded Questions
+
+                    </button>
+
+                </div>
+
+
+                <!-- Step 2: Set Timer -->
+
+                <div class="mb-8">
+
+                    <label class="block text-lg font-medium mb-4">Set Timer:</label>
+
+                    <div class="grid grid-cols-3 gap-4">
+
+                        <div>
+
+                            <label for="timer-hours" class="block text-sm font-medium text-gray-700 mb-2">Hours</label>
+
+                            <input type="number" id="timer-hours" min="0" max="23" value="0" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500" placeholder="0">
+
+                        </div>
+
+                        <div>
+
+                            <label for="timer-minutes" class="block text-sm font-medium text-gray-700 mb-2">Minutes</label>
+
+                            <input type="number" id="timer-minutes" min="0" max="59" value="30" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500" placeholder="30">
+
+                        </div>
+
+                        <div>
+
+                            <label for="timer-seconds" class="block text-sm font-medium text-gray-700 mb-2">Seconds</label>
+
+                            <input type="number" id="timer-seconds" min="0" max="59" value="0" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500" placeholder="0">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Step 3: Start Test -->
+
+                <button type="button" id="start-button" class="w-full py-4 px-6 text-xl font-bold text-white bg-green-600 rounded-lg hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition-transform duration-150 active:scale-95">
+
+                    Start Test
+
+                </button>
+
+            </section>
+
+
+            <!-- View 2: Test View -->
+
+            <section id="test-view" class="hidden">
+
+                <!-- Test Header: Timer and Progress -->
+
+                <div class="flex justify-between items-center mb-6 p-4 bg-blue-50 rounded-lg">
+
+                    <div>
+
+                        <span class="text-lg font-semibold text-blue-800">Time Left:</span>
+
+                        <span id="timer-display" class="text-xl font-bold text-blue-800">00:00</span>
+
+                    </div>
+
+                    <div>
+
+                        <span class="text-lg font-semibold text-blue-800">Progress:</span>
+
+                        <span id="progress-display" class="text-xl font-bold text-blue-800">0/0</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Question Area -->
+
+                <div id="question-container" class="mb-6">
+
+                    <p id="question-text" class="text-xl font-medium mb-6"></p>
+
+                    <div id="options-container" class="space-y-4">
+
+                        <!-- Options will be injected here -->
+
+                    </div>
+
+                </div>
+
+
+                <!-- Navigation -->
+
+                <div class="flex justify-between mt-8">
+
+                    <button type="button" id="prev-button" class="py-3 px-6 text-lg font-medium text-white bg-gray-500 rounded-lg hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2 transition-transform duration-150 active:scale-95">
+
+                        Previous
+
+                    </button>
+
+                    <button type="button" id="next-button" class="py-3 px-6 text-lg font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-transform duration-150 active:scale-95">
+
+                        Next
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- View 3: Results View -->
+
+            <section id="results-view" class="hidden text-center">
+
+                <h2 class="text-3xl font-bold mb-4 text-gray-800">Test Complete!</h2>
+
+
+                <div class="mb-6 p-6 bg-gray-50 rounded-lg">
+
+                    <p class="text-xl text-gray-700">Your Score:</p>
+
+                    <p id="score-display" class="text-6xl font-bold my-4 text-blue-700">0%</p>
+
+                    <p id="score-details" class="text-lg text-gray-600">(0 / 0 correct)</p>
+
+                </div>
+
+
+                <!-- Review Section (Initially hidden) -->
+
+                <div id="review-container" class="mt-8 text-left hidden">
+
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-700">Review Your Missed Questions:</h3>
+
+                    <div id="review-content" class="space-y-6">
+
+                        <!-- Missed questions will be injected here -->
+
+                    </div>
+
+                </div>
+
+
+                <!-- Action Buttons -->
+
+                <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                    <button type="button" id="review-button" class="py-3 px-6 text-lg font-medium text-white bg-purple-600 rounded-lg hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2">
+
+                        Review Answers
+
+                    </button>
+
+                    <button type="button" id="retake-button" class="py-3 px-6 text-lg font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+
+                        Retake Test
+
+                    </button>
+
+                    <button type="button" id="load-new-button" class="py-3 px-6 text-lg font-medium text-white bg-gray-700 rounded-lg hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-600 focus:ring-offset-2">
+
+                        Load New Set
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript Logic -->
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html> 

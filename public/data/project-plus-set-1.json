@@ -1,0 +1,662 @@
+[
+  {
+    "question": "A project manager is leading a software development project where the client has a clear, fixed vision of the final product and has provided detailed, unchanging requirements. The client has stated that the scope is non-negotiable. Which project methodology is MOST appropriate for this situation?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A team is developing a new mobile application in a highly competitive market. The requirements are expected to change frequently based on user feedback from early releases. The team needs a methodology that prioritizes flexibility and iterative progress. Which methodology should be selected?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is comparing Agile and Waterfall methodologies. Which of the following statements accurately describes a key difference in team composition?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project stakeholder submits a request to add a new feature to the software application currently in the execution phase. This feature was not in the original scope. What is the FIRST step the project manager should take according to a formal change control process?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A developer on the project team discovers a more efficient way to write a module of code, which will not alter the feature's functionality but will improve system performance. This constitutes what type of change?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "During a risk assessment, the project manager identifies that a key hardware vendor has a high probability of going bankrupt. The team decides to select a different, more stable vendor, despite a slightly higher cost. This is an example of which risk response strategy?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project team is aware that their new software release may contain minor bugs. The team budgets for a support team to be on standby after launch to address these bugs as they are reported. This is an example of which risk response strategy?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "The project's primary database administrator has just resigned. The project cannot proceed with the database migration task until a replacement is found. How should the project manager FIRST classify and record this event?",
+    "options": [
+      "As a risk in the risk register.",
+      "As an issue in the issue log.",
+      "As a change request in the change log.",
+      "As a milestone in the project schedule."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is actively tracking potential future problems in a document. One item, 'Key vendor may deliver server hardware late,' is being monitored. Which document is the project manager using?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is developing a schedule. Task B cannot start until Task A is finished. Which type of logical dependency does this represent?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "In an Agile project, what is the primary purpose of story estimation using story points?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is analyzing a project's performance and calculates the following: CPI = 1.2, SPI = 0.8. Which of the following BEST describes the project's status?",
+    "options": [
+      "Over budget and ahead of schedule.",
+      "Under budget and behind schedule.",
+      "Over budget and behind schedule.",
+      "Under budget and ahead of schedule."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A project team is conducting a final check of a software deliverable by running it through a series of tests to find defects and ensure it meets the documented requirements. This activity is an example of:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is auditing the project's development process to ensure the team is adhering to the company's established coding standards and documentation procedures. This activity is an example of:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "What is the primary difference between verification and validation in quality management?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager needs to send a complex, legally binding contract addendum to a vendor. Which communication method is most appropriate?",
+    "options": [
+      "Informal and verbal (phone call)",
+      "Informal and written (instant message)",
+      "Formal and written (registered mail or secure email)",
+      "Formal and verbal (project status meeting)"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A project team has members located in different time zones, making it difficult to schedule real-time meetings. The project manager decides to use a shared document repository and an email distribution list for updates. This is an example of which communication type?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is preparing for the weekly project status meeting. To ensure the meeting is productive and stays on topic, what is the MOST important document to prepare and distribute beforehand?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "An Agile team holds a 15-minute meeting at the start of each day where members answer three questions: What did I do yesterday? What will I do today? What impediments are in my way? What is this meeting called?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "An organization is structured such that team members report to both a functional manager (e.g., Director of Engineering) and a project manager for the duration of a project. What is this organizational structure called?",
+    "options": [
+      "Functional",
+      "Projectized",
+      "Matrix",
+      "Hierarchical"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is working in a projectized organizational structure. Which of the following is the MOST likely challenge the project manager will face?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "The project manager identifies that the in-house development team lacks the specialized expertise to build a specific encryption module. What is the FIRST step in the resource procurement process?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A company wants to purchase a new Customer Relationship Management (CRM) system. They send a document to vendors asking for detailed proposals on how they would implement their solution to meet the company's needs. What is this document called?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is evaluating two vendors. Vendor A has the lowest cost. Vendor B has a slightly higher cost but a much stronger technical approach and better references. The PM chooses Vendor B. This selection is MOST likely based on which technique?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "What is the primary difference between a 'project' and a 'program'?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A large organization manages its investments based on strategic goals. This includes a collection of projects, programs, and operational work. What is this entire collection called?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "An IT project is adopting a new methodology that emphasizes collaboration between software developers and IT operations, focusing on automating and streamlining the deployment pipeline. This methodology is known as:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager's team is small and highly skilled. They decide to use a methodology that involves pair programming, frequent releases, and continuous testing. This is characteristic of:",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "During a project's execution phase, the project manager approves a stakeholder's request to add a new reporting feature. This change will require an additional $15,000 and two weeks of development time. This is an example of:",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A risk is identified that has a very high impact but a very low probability. The project manager documents the risk in the risk register but allocates no contingency budget or resources to it. This is which type of risk response?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project has a high probability of a positive risk (an opportunity) occurring. The team takes proactive steps to ensure the opportunity is realized, such as assigning their best developer to the task. This is an example of which positive risk response?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is performing qualitative risk analysis. What is the primary output of this process?",
+    "options": [
+      "A list of prioritized risks based on their probability and impact.",
+      "A specific dollar amount ($) assigned to each risk.",
+      "A simulation model showing the most likely project completion date.",
+      "A signed insurance policy transferring the risk to a third party."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager needs to determine the monetary value of a risk. The team estimates a 30% probability that a server will fail, which would cost $50,000 to replace. What is the Expected Monetary Value (EMV) of this risk?",
+    "options": [
+      "$50,000",
+      "$15,000",
+      "$30,000",
+      "$1,500"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is reviewing the project schedule and identifies a series of tasks (A-B-C-D) that, if delayed, will delay the entire project's end date. This sequence of tasks is known as the:",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A team is in the 'Forming' stage of the team life cycle. Which of the following activities is MOST common during this stage?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A business case is being prepared to justify a new IT project. Which document is the MOST important artifact to include in the discovery phase to justify the project's cost?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "An organization is considering a project to replace its on-premises servers with a cloud-based subscription service. How would the accounting department MOST likely classify the cost of the on-premises servers versus the new cloud subscription fees?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is formally documenting the project's objectives, success criteria, high-level requirements, and constraints. This document will be used to formally authorize the project's existence. What is this document?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is creating a document to identify all individuals and groups who will be affected by the project or can influence its outcome. What is this document called?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is creating a chart to define the roles and responsibilities for project tasks. The chart uses the labels 'Responsible', 'Accountable', 'Consulted', and 'Informed'. What is this chart called?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "What is the primary purpose of a project kickoff meeting?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is in the planning phase and needs to decompose the project scope into smaller, more manageable components. The final output is a deliverable-oriented hierarchical decomposition of the work. What is this document?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "In an Agile project, the team maintains a prioritized list of all desired features, enhancements, and bug fixes for the product. What is this artifact called?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is developing a plan that outlines how, when, and to whom project information will be distributed. This plan includes details on status meetings, reports, and escalation paths. What is this plan?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project manager is performing an initial risk assessment during the planning phase. What is the PRIMARY goal of this activity?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project is transitioning from development to operations. The project team is providing documentation and training to the IT help desk, who will be responsible for supporting the product after it goes live. This is part of which plan?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "During project execution, two senior developers have a public disagreement about the best technical approach to solve a problem. The project manager brings them into a room to discuss the pros and cons of both approaches and find a solution that incorporates the best of both ideas. This conflict resolution technique is called:",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "Two team members are in a heated argument. The project manager decides to postpone the discussion, telling the team members to 'cool off' and that the issue will be dealt with next week. This conflict resolution technique is known as:",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is at a formal review point at the end of a project phase. The steering committee must approve the deliverables from this phase before the next phase can begin. What is this review called?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project has reached its final deadline. The project manager is conducting a meeting with the customer to demonstrate the product and get their formal signature indicating the product meets the agreed-upon requirements. This activity is called:",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "What is the primary purpose of the 'lessons learned' documentation created during the project closing phase?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project is complete. The project manager formally notifies the team members that they are no longer assigned to the project and can return to their functional departments or move to new projects. This is called:",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is using a tool that displays project tasks as horizontal bars along a timeline. The tool is excellent for visualizing the project schedule, task dependencies, and progress. What is this tool?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "An Agile project manager is tracking the amount of work remaining in a sprint. The PM uses a chart that plots the remaining effort (in story points) on the Y-axis against time (in days) on the X-axis. What is this chart?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is concerned about scope creep. The PM wants to use a chart that can clearly visualize both the amount of work completed and any new work that has been added to the project's total scope. What is the BEST chart to use?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager needs to identify the longest sequence of dependent tasks that determines the total project duration. Which tool or technique would be MOST helpful?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is reviewing a list of identified risks and their corresponding mitigation strategies. Which document would contain this information?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project team uses a cloud-based software tool that allows them to share documents, communicate in real-time via chat, and hold video conferences. This is an example of what type of tool?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is analyzing quality control data. The PM wants to identify the few most significant causes of defects. Which chart should be used, which displays causes in descending order of frequency or impact?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is investigating the relationship between two variables, such as the number of hours a developer trains and the number of bugs they produce. Which chart would be used to plot these two variables to see if a correlation exists?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is leading a brainstorming session to determine the possible root causes of a server outage. The team is organizing the potential causes into categories like 'People', 'Process', and 'Technology'. What is this tool called?",
+    "options": [
+      "Pareto chart",
+      "Gantt chart",
+      "Control chart",
+      "Fishbone (Ishikawa) diagram"
+    ],
+    "answer_index": 3
+  },
+  {
+    "question": "A project manager is analyzing a project's impact on the environment, its relationship with the local community, and its adherence to ethical business practices. This analysis falls under which category of governance?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project involves handling sensitive customer data, including credit card numbers and home addresses. The project manager must ensure the project complies with data protection laws and that this information is encrypted. This is a consideration of:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is running an IT project that must comply with a specific regulation, such as GDPR or HIPAA. This compliance requirement is best classified as:",
+    "options": [
+      "A project risk",
+      "A project deliverable",
+      "A governance constraint",
+      "A schedule milestone"
+    ],
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is planning an IT project that requires new hardware. The PM needs to understand the difference between purchasing the hardware outright versus using a cloud-based 'pay-as-you-go' model. These models are examples of:",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "An IT project is leveraging a cloud model where the vendor provides the hardware, networking, and storage, but the project team is responsible for managing the operating system, middleware, and applications. What is this cloud model?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project team is using a cloud service that provides a fully functional application, such as a CRM or email service, over the internet. The team only manages their user accounts and data. What is this cloud model?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A software development team has a separate, isolated network environment that mirrors the live production environment. They deploy new code to this environment to conduct final testing before it is released to customers. What is this environment called?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A development team uses an automated process that builds and runs unit tests on the code every time a developer commits a change to the central repository. What is this practice known as?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following describes an Agile approach to project management?",
+    "options": [
+      "A linear and sequential process where each phase must be completed before the next begins.",
+      "An iterative approach that focuses on delivering value in small increments and adapting to change.",
+      "A process focused primarily on financial auditing and contract management.",
+      "A rigid methodology where the project scope is fixed and cannot be changed after the planning phase."
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is facilitating a collaborative meeting with stakeholders to gather requirements for a new software application. This type of meeting is best described as a:",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "During a meeting, the project manager assigns a team member to take notes, record decisions, and distribute a summary to all attendees. What is this role called?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is using a contract type where the vendor is paid for all of their allowed expenses, plus an additional fee as profit. What is this contract type?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project is procuring services from a vendor. The project manager needs a legally binding document that details the specific work to be performed, the deliverables, and the acceptance criteria. What is this document?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "Before signing a contract, a project manager asks a vendor to sign a document that prevents the vendor from sharing any of the project's sensitive or proprietary information. What is this document?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "Which document provides the justification for a project, including a cost-benefit analysis and alignment with strategic goals, and is created during the discovery/concept phase?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is determining the high-level boundaries of a project—what is included and, just as importantly, what is excluded. This is documented in the preliminary scope statement within which document?",
+    "options": [
+      "Project Charter",
+      "Issue Log",
+      "Meeting Minutes",
+      "Vendor Contract"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "What is the primary function of a records management plan developed during project initiation?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "In the project planning phase, a project manager develops a detailed document that defines exactly what the project will deliver and what work is required to create those deliverables. What is this document?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is creating a project schedule and determines that the 'Testing' phase must begin 5 days *before* the 'Documentation' phase is finished. This is an example of what type of dependency relationship?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "The project management plan has been approved. The project manager saves this version of the plan (including scope, schedule, and cost) as the official version to be measured against. What is this saved version called?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project is implementing a new enterprise-wide software. The project manager is developing a plan to manage the 'people side' of the change, including communication, training, and ensuring user adoption. This is an example of:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is managing a vendor who is consistently failing to meet deliverable deadlines as specified in the contract. What is the MOST appropriate first action?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "Two team members are in a dispute. The project manager emphasizes the points they agree on and downplays the disagreement, calling it a 'minor misunderstanding' to maintain team harmony. This conflict resolution technique is:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is using a visual, board-based tool to manage the team's workflow. The tool has columns for 'To Do', 'In Progress', and 'Done'. This is a key tool in which methodology?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager needs to communicate project status to senior executives. The PM uses a tool that provides a high-level, graphical, at-a-glance summary of key metrics like schedule, budget, and risks. What is this tool?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is reviewing an employee's billable hours to charge them to the correct project code. Which tool would the PM use to find this information?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager needs to share project documents, standard templates, and lessons learned from past projects with the entire team. Which of the following would be the BEST tool to use?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is using a quality chart that plots data points over time with upper and lower specification limits. The chart is used to determine if a process is stable and in control. What is this chart called?",
+    "options": [
+      "Control chart",
+      "Pareto chart",
+      "Fishbone diagram",
+      "Histogram"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is reviewing a bar chart that shows the frequency distribution of defects, such as 'login errors' or 'data-entry bugs'. This chart helps visualize the most common types of defects. What is this chart?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager for a software company must ensure that the project's data handling practices comply with the 'General Data Protection Regulation'. This regulation primarily concerns:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "An IT project involves deploying new servers, configuring network switches, and installing new cabling. These components are collectively part of the project's:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A software development team's automated pipeline is set up to not only test code but to also automatically release any code that passes all tests directly to the live customer environment. This practice is known as:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A team member reports a potential delay in a critical task. The project manager first assesses the impact on the project's baselines and then presents the findings and options to the steering committee. This is an example of which process?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is analyzing a new risk. The PM determines that the risk has a 20% probability of occurring, and if it does, the impact will be $100,000. What is the Expected Monetary Value (EMV) of this risk?",
+    "options": [
+      "$20,000",
+      "$100,000",
+      "$120,000",
+      "$80,000"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "A project is in the execution phase. A major, unexpected problem occurs that was not identified in the risk register. This problem is now blocking the team's progress. The project manager must immediately:",
+    "options": [
+      "Open a new entry in the issue log and develop a resolution plan.",
+      "Add the problem to the risk register as a new risk.",
+      "Conduct a lessons learned session with the team.",
+      "Close the project and release the resources."
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "A project has the following values: Planned Value (PV) = $50,000, Earned Value (EV) = $40,000, Actual Cost (AC) = $45,000. What is the Schedule Variance (SV)?",
+    "options": [
+      "-$5,000",
+      "-$10,000",
+      "+$5,000",
+      "+$10,000"
+    ],
+    "answer_index": 1
+  },
+  {
+    "question": "Using the same project data: Planned Value (PV) = $50,000, Earned Value (EV) = $40,000, Actual Cost (AC) = $45,000. What is the Cost Variance (CV)?",
+    "options": [
+      "-$5,000",
+      "-$10,000",
+      "+$5,000",
+      "+$10,000"
+    ],
+    "answer_index": 0
+  },
+  {
+    "question": "An Agile team has just completed a two-week sprint. They are holding a meeting to demonstrate the working software they built during the sprint to the Product Owner and other stakeholders. What is this meeting?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "Immediately after the Sprint Review, the Agile team (including the Scrum Master and Product Owner) meets privately. The purpose of this meeting is to discuss what went well, what went poorly, and how they can improve their process in the next sprint. What is this meeting?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "Which of the following BEST describes a project manager's authority in a 'Functional' organizational structure?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "In which organizational structure does the project manager have the HIGHEST level of authority and control over project resources?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project manager is acquiring a team and needs to analyze the gap between the project's needs and the existing team's capabilities. This is known as:",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is working with a vendor on a contract that has a fixed price for the entire scope of work. What is the PRIMARY risk in this type of contract for the *vendor*?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is using a contract type where the vendor is paid a set rate for each hour worked, plus the cost of materials. This is MOST appropriate when the scope of work is not well-defined. What is this contract type?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "During the discovery phase, a project is analyzed for its 'current state vs. future state'. What is the purpose of this analysis?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is in the initiation phase and is reviewing existing artifacts. Which of the following would be MOST helpful for understanding the stakeholder's expectations for project deliverables?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is developing a transition plan. Which of the following is a key consideration for the 'operational handoff'?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "At the end of a project, the project manager holds a final meeting to review the project's successes and failures, gather feedback, and obtain formal sign-off. What is this meeting called?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project is being formally closed. The project manager is gathering all project documents, including the final plan, change logs, and status reports, and storing them in a central, secure location. This activity is called:",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is using a productivity tool specifically designed to help the team manage customer support requests and bug reports. What is this type of tool?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is using a chart to analyze the project's velocity, or the rate at which the team is completing work. This chart is MOST commonly used in which methodology?",
+    "options":,
+    "answer_index": 1
+  },
+  {
+    "question": "A project manager is using a tool to help make a decision. The tool maps out different choices and their potential outcomes in a tree-like structure. What is this tool?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project's activities must adhere to new environmental regulations regarding electronic waste disposal. This is an example of which IT governance consideration?",
+    "options":,
+    "answer_index": 0
+  },
+  {
+    "question": "A project manager is implementing security controls to prevent unauthorized access to the company's physical data center. This is an example of what type of security?",
+    "options":,
+    "answer_index": 2
+  },
+  {
+    "question": "A project manager is defining the policies for how data should be handled during the project, including encryption of data at rest and in transit. This is an example of what type of security concept?",
+    "options":,
+    "answer_index": 3
+  },
+  {
+    "question": "A project team is using a cloud model where the vendor provides the hardware, operating system, and database. The team only needs to deploy their application code. What is this cloud model?",
+    "options":,
+    "answer_index": 2
+  }
+]

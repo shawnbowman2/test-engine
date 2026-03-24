@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3a2dd4f5-2ea1-4fd8-a11a-a1e523915f6c"></script>
+    
+    <title>StaticTest Engine - Help</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .help-section {
+            margin-bottom: 2rem;
+        }
+        .help-section h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 0.75rem;
+        }
+        .help-section p, .help-section li {
+            line-height: 1.6;
+            color: #374151;
+        }
+        .help-section ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .help-section li {
+            margin-bottom: 0.5rem;
+        }
+        .code-block {
+            background-color: #f3f4f6;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+            overflow-x: auto;
+        }
+        .json-example {
+            background-color: #f3f4f6;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+            overflow-x: auto;
+        }
+        .resource-item {
+            margin-top: 1rem;
+        }
+        .resource-note {
+            margin-top: 1rem;
+            font-size: 0.875rem;
+            color: #666;
+        }
+        .help-section a {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+        .help-section a:hover {
+            color: #1e40af;
+        }
+        .mt-12 a {
+            color: white;
+            text-decoration: none;
+        }
+        .mt-12 a:hover {
+            color: white;
+        }
+        .warning-box {
+            background-color: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0.25rem;
+        }
+        .warning-box p {
+            color: #92400e;
+            margin: 0;
+        }
+        .warning-box strong {
+            color: #b45309;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <div class="container mx-auto p-4 md:p-8 max-w-3xl">
+        <!-- Header -->
+        <header class="mb-8">
+            <h1 class="text-4xl font-bold text-center text-blue-700">StaticTest Engine Help</h1>
+            <p class="text-center text-lg text-gray-600 mt-2">Learn how to use the StaticTest Engine to take practice tests</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+
+            <!-- Getting Started -->
+            <div class="help-section">
+                <h2>Getting Started</h2>
+                <p>StaticTest Engine is a simple, no-server-required practice test application. You provide the questions in JSON format, set a timer, and take the test. Your answers are stored in your browser's local storage.</p>
+            </div>
+            <div class="help-section">
+                <h2>Warning</h2>
+                <p>It is important that we do not copy actual exam questions and create a simple brain dump. Doing so is both legally and ethically unacceptable. It is also not effective for learning the material. Instead, make your own question set. Either do it your self or use AI with human review. </p>
+            </div>
+
+            <!-- Step 1: Prepare Your Test Questions -->
+            <div class="help-section">
+                <h2>Step 1: Prepare Your Test Questions</h2>
+                <p>Create a JSON file containing your test questions. The file must be a valid JSON array with objects following this structure:</p>
+                <div class="json-example">
+[<br>
+&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"question": "What is 2+2?",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"options": ["3", "4", "5", "6"],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"answer_index": 1<br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"question": "What is the capital of France?",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"options": ["London", "Berlin", "Paris", "Madrid"],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"answer_index": 2<br>
+&nbsp;&nbsp;}<br>
+]
+                </div>
+                <p><strong>Important:</strong></p>
+                <ul>
+                    <li><code>question</code> — the question text (string)</li>
+                    <li><code>options</code> — array of answer choices (strings)</li>
+                    <li><code>answer_index</code> — the zero-based index of the correct answer in the options array</li>
+                </ul>
+            </div>
+
+            <!-- Step 2: Load Questions -->
+            <div class="help-section">
+                <h2>Step 2: Load Your Questions</h2>
+                <p>You can load questions in two ways:</p>
+                <ul>
+                    <li><strong>Upload a JSON file:</strong> Click "Browse..." and select your .json file. The app will validate and load it.</li>
+                    <li><strong>Paste JSON directly:</strong> Copy and paste your JSON data into the "Paste JSON Data" textarea and click "Start Test".</li>
+                </ul>
+                <p>After loading, the "Data Status" section will show how many questions were loaded. If there's an error (invalid JSON or missing required fields), you'll see an error message.</p>
+            </div>
+
+            <!-- Step 3: Set Timer -->
+            <div class="help-section">
+                <h2>Step 3: Set a Timer</h2>
+                <p>Enter the number of minutes you want for the test. For example, if you want 60 minutes, enter <code>60</code>. The timer starts when you click "Start Test" and counts down in real-time.</p>
+                <p>If the timer reaches 0:00, the test automatically finishes and shows your results.</p>
+            </div>
+
+            <!-- Step 4: Take the Test -->
+            <div class="help-section">
+                <h2>Step 4: Take the Test</h2>
+                <p>Once you've loaded questions and set a timer, click the green "Start Test" button. The app will show:</p>
+                <ul>
+                    <li><strong>Timer:</strong> Time remaining for the test (updates every second)</li>
+                    <li><strong>Progress:</strong> Your current question number and total (e.g., "5 / 100")</li>
+                    <li><strong>Question:</strong> The question text</li>
+                    <li><strong>Options:</strong> Four multiple-choice answers; click anywhere on an option to select it</li>
+                    <li><strong>Navigation:</strong> Use "Previous" and "Next" buttons to move between questions</li>
+                </ul>
+                <p>Your answers are automatically saved as you move between questions. If you close the page, you can reload it and the app will resume where you left off (until the timer expires).</p>
+            </div>
+
+            <!-- Step 5: Review Results -->
+            <div class="help-section">
+                <h2>Step 5: Review Your Results</h2>
+                <p>When you finish the test (by clicking "Finish Test" on the last question or when the timer expires), the app shows:</p>
+                <ul>
+                    <li><strong>Your Score:</strong> Percentage and raw count (e.g., "85% (85 / 100 correct)")</li>
+                    <li><strong>Review Answers:</strong> Click this button to see all questions you answered incorrectly, with the correct answer highlighted</li>
+                    <li><strong>Retake Test:</strong> Start a new test using the same questions and timer settings</li>
+                    <li><strong>Load New Set:</strong> Go back to the setup screen to load different questions</li>
+                </ul>
+            </div>
+
+            <!-- Local Storage & Privacy -->
+            <div class="help-section">
+                <h2>Local Storage &amp; Privacy</h2>
+                <p>StaticTest Engine stores all your test data in your browser's local storage, including:</p>
+                <ul>
+                    <li>Your loaded questions</li>
+                    <li>Your answers</li>
+                    <li>Your timer settings</li>
+                </ul>
+                <p>This data is <strong>never sent to a server</strong> — everything stays on your device. Clearing your browser cache or local storage will delete this data.</p>
+            </div>
+
+            <!-- Troubleshooting -->
+            <div class="help-section">
+                <h2>Troubleshooting</h2>
+                <div class="mb-6">
+                    <p><strong>Q: I uploaded a JSON file but got an error.</strong></p>
+                    <p>A: Check that your JSON is valid and includes all required fields: <code>question</code>, <code>options</code> (array), and <code>answer_index</code> (number). Use a JSON validator (e.g., <a href="https://jsonlint.com/" target="_blank" class="text-blue-600 underline">jsonlint.com</a>) to check your file.</p>
+                </div>
+                <div class="mb-6">
+                    <p><strong>Q: The timer didn't start or the test didn't begin.</strong></p>
+                    <p>A: Make sure you've set a valid timer (greater than 0) and loaded at least one question before clicking "Start Test". Both are required.</p>
+                </div>
+                <div class="mb-6">
+                    <p><strong>Q: Can I edit my answers after finishing?</strong></p>
+                    <p>A: No, the test is locked after you finish. However, you can click "Retake Test" to try the same questions again.</p>
+                </div>
+                <div>
+                    <p><strong>Q: What happens if my timer expires?</strong></p>
+                    <p>A: The test automatically finishes and shows your score based on answers submitted so far. Any unanswered questions are marked incorrect.</p>
+                </div>
+            </div>
+
+            <!-- JSON Tips -->
+            <div class="help-section">
+                <h2>JSON Tips</h2>
+                <ul>
+                    <li>Use a text editor (VS Code, Sublime Text, etc.) to create and edit JSON files.</li>
+                    <li>Always use double quotes <code>"</code> for keys and string values, not single quotes.</li>
+                    <li>Make sure <code>answer_index</code> is a number, not a string. For example, use <code>1</code>, not <code>"1"</code>.</li>
+                    <li>The first option (index 0) is the first choice, the second option (index 1) is the second choice, etc.</li>
+                    <li>Test your JSON with a validator before uploading to avoid errors.</li>
+                </ul>
+            </div>
+
+            <!-- AI Question Generation Prompt -->
+            <div class="help-section">
+                <h2>Using AI to Generate Question Sets</h2>
+                <p>You can use AI systems (such as Gemini, ChatGPT, or other research-capable models) to quickly create large sets of practice questions. Here is a recommended prompt to use with these tools:</p>
+                <div class="code-block">
+    Use the attached exam requirements and the attached guidelines to writing exam questions along with your own research to write a set of 100+ practice exam questions for the {exam name} test. <strong>HARD REQUIREMENT</strong> the output must be json in this <strong>exact</strong> format<br><br>[
+  {
+    "question": "What is 2+2?",
+    "options": ["3", "4", "5", "6"],
+    "answer_index": 1
+  },
+  {
+    "question": "What is the capital of France?",
+    "options": ["London", "Berlin", "Paris", "Madrid"],
+    "answer_index": 2
+  }
+]
+                </div>
+                <p>Replace <code>{exam name}</code> with the name of your test. Attach any specific requirements or guidelines as context for the AI. Always verify the output for accuracy and formatting before uploading.</p>
+            </div>
+
+            <!-- Sample Resources -->
+            <div class="help-section">
+                <h2>Sample Resources to Get Started</h2>
+                <p>We've included reference materials to help you prepare practice exams. Download these PDFs for guidance on exam structure and best practices:</p>
+                <ul>
+                    <li>
+                        <strong><a href="CompTIA_SecurityX_CAS-005_Exam_Objectives.pdf">CompTIA SecurityX (SecurityX) CAS-005 Exam Objectives</a></strong><br>
+                        <span class="text-gray-600 text-sm">Official exam objectives and domains for the CompTIA SecurityX certification test.</span>
+                    </li>
+                    <li class="resource-item">
+                        <strong><a href="Crafting Certification Exam Questions.pdf">Crafting Certification Exam Questions</a></strong><br>
+                        <span class="text-gray-600 text-sm">Best practices and guidelines for writing effective certification exam questions and creating quality practice tests.</span>
+                    </li>
+                </ul>
+                <p class="resource-note">Download these files, review the exam objectives and guidelines, then use the AI prompt above to generate a comprehensive question set in the required JSON format.</p>
+            </div>
+
+            <!-- Sample Question Set -->
+            <div class="help-section">
+                <h2>Try It Out: Sample Question Set</h2>
+                <p>We've included a sample CompTIA SecurityX practice question set ready to use:</p>
+                <ul>
+                    <li>
+                        <strong><a href="data/security-x-set-1.json" download="security-x-set-1.json">SecurityX Practice Questions (November 2025)</a></strong><br>
+                        <span class="text-gray-600 text-sm">A pre-built question set for CompTIA SecurityX exam practice.</span>
+                    </li>
+                </ul>
+                <div class="warning-box">
+                    <p><strong>⚠️ Important:</strong> This sample question set is provided for demonstration purposes. <strong>Always verify the accuracy and relevance of all questions</strong> against the official <a href="CompTIA_SecurityX_CAS-005_Exam_Objectives.pdf">CompTIA SecurityX exam objectives</a> before using for serious exam preparation. Exam content and questions may change over time, and it is your responsibility to ensure the material is current and accurate for your certification goals.</p>
+                </div>
+                <p class="resource-note">Simply download the file and upload it to the app to start practicing immediately, or use it as a reference for the JSON format.</p>
+            </div>
+
+            <!-- Back Link -->
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-4">Ready to take a test?</p>
+                <a href="index.html" class="inline-block py-3 px-8 text-lg font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">Back to StaticTest Engine</a>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>
